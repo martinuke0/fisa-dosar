@@ -1,0 +1,165 @@
+{
+  "operator": "DEER",
+  "have": 2,
+  "total": 14,
+  "missing": [
+    {
+      "id": "own",
+      "who": "Client",
+      "label": "Drept de proprietate sau de folosință pe imobil",
+      "have": false
+    },
+    {
+      "id": "supply",
+      "who": "Client",
+      "label": "Contractul cu furnizorul de energie",
+      "have": false
+    },
+    {
+      "id": "req",
+      "who": "Tu",
+      "label": "Cerere de racordare către DEER",
+      "have": false
+    },
+    {
+      "id": "sld",
+      "who": "Tu",
+      "label": "Schemă monofilară",
+      "have": false
+    },
+    {
+      "id": "inv",
+      "who": "Tu",
+      "label": "Fișă tehnică invertor",
+      "have": false
+    },
+    {
+      "id": "mod",
+      "who": "Tu",
+      "label": "Fișă tehnică panouri",
+      "have": false
+    },
+    {
+      "id": "ce",
+      "who": "Tu",
+      "label": "Declarație de conformitate",
+      "have": false
+    },
+    {
+      "id": "anre",
+      "who": "Tu",
+      "label": "Autorizație ANRE a electricianului care semnează",
+      "have": false
+    },
+    {
+      "id": "bat",
+      "who": "Tu",
+      "label": "Dacă intră baterie: omologare și compatibilitate cu invertorul",
+      "have": false
+    },
+    {
+      "id": "pif",
+      "who": "După montaj",
+      "label": "Proces-verbal de punere în funcțiune",
+      "have": false
+    },
+    {
+      "id": "cert",
+      "who": "După montaj",
+      "label": "Certificat de racordare actualizat",
+      "have": false
+    },
+    {
+      "id": "prosumer",
+      "who": "După montaj",
+      "label": "Contract de prosumator semnat cu furnizorul, nu cu distribuitorul",
+      "have": false
+    }
+  ],
+  "items": [
+    {
+      "id": "ci",
+      "who": "Client",
+      "label": "Carte de identitate, același nume ca pe factura de energie",
+      "have": true
+    },
+    {
+      "id": "bill",
+      "who": "Client",
+      "label": "Factură de energie din ultimele 6 luni, același loc de consum",
+      "have": true
+    },
+    {
+      "id": "own",
+      "who": "Client",
+      "label": "Drept de proprietate sau de folosință pe imobil",
+      "have": false
+    },
+    {
+      "id": "supply",
+      "who": "Client",
+      "label": "Contractul cu furnizorul de energie",
+      "have": false
+    },
+    {
+      "id": "req",
+      "who": "Tu",
+      "label": "Cerere de racordare către DEER",
+      "have": false
+    },
+    {
+      "id": "sld",
+      "who": "Tu",
+      "label": "Schemă monofilară",
+      "have": false
+    },
+    {
+      "id": "inv",
+      "who": "Tu",
+      "label": "Fișă tehnică invertor",
+      "have": false
+    },
+    {
+      "id": "mod",
+      "who": "Tu",
+      "label": "Fișă tehnică panouri",
+      "have": false
+    },
+    {
+      "id": "ce",
+      "who": "Tu",
+      "label": "Declarație de conformitate",
+      "have": false
+    },
+    {
+      "id": "anre",
+      "who": "Tu",
+      "label": "Autorizație ANRE a electricianului care semnează",
+      "have": false
+    },
+    {
+      "id": "bat",
+      "who": "Tu",
+      "label": "Dacă intră baterie: omologare și compatibilitate cu invertorul",
+      "have": false
+    },
+    {
+      "id": "pif",
+      "who": "După montaj",
+      "label": "Proces-verbal de punere în funcțiune",
+      "have": false
+    },
+    {
+      "id": "cert",
+      "who": "După montaj",
+      "label": "Certificat de racordare actualizat",
+      "have": false
+    },
+    {
+      "id": "prosumer",
+      "who": "După montaj",
+      "label": "Contract de prosumator semnat cu furnizorul, nu cu distribuitorul",
+      "have": false
+    }
+  ]
+}
