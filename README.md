@@ -20,6 +20,18 @@ Contractul de prosumator se semnează cu furnizorul, nu cu distribuitorul. Fișa
 
 Nu e formularul oficial al distribuitorului. E o listă de teren ca să nu mai faci un drum pentru un act uitat.
 
+## Cum îl arăți
+
+```bash
+PYTHONPATH=src python -m fisa_dosar examples/sample.json
+```
+
+Tastezi `examples/sample.json`: operator `deer`, ai deja buletinul și factura.
+
+Înapoi vin `2` acte din `14`, cu cererea către DEER.
+
+Îi spui să schimbe operatorii și lista din `config/default.json`, nu codul.
+
 ## Problem
 
 A prosumer file is a stack from three sides: what the client already has at home, what you draw up, and what exists only after commissioning. The distributors ask for the same core, with their own name on the connection request. People work from a photo of last month's stack. The ANRE licence stays in the van. The client is sent to the distributor for a contract the supplier signs.
@@ -308,6 +320,8 @@ docker run --rm fisa-dosar examples/sample.json
 ```
 
 No third-party Python packages. `pip install .` only needs setuptools to build the package.
+
+Deploying this for a paying client needs a commercial license; evaluation and private customization are free. See LICENSE.
 
 ## Exit codes
 
