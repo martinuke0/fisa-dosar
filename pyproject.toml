@@ -1,0 +1,12 @@
+[project]
+name = "fisa-dosar"
+version = "0.1.0"
+description = "Prosumer dossier checklist for Delgaz, DEER, Rețele Electrice, or another DSO."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+fisa-dosar = "fisa_dosar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
